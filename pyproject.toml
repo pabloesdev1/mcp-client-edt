@@ -1,0 +1,13 @@
+[project]
+name = "mcp-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-mcp-adapters>=0.1.12",
+    "langchain-openai>=1.0.2",
+    "langgraph>=1.0.2",
+    "langgraph-cli[inmem]>=0.4.7",
+    "python-dotenv>=1.2.1",
+]
